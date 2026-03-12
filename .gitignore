@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+.DS_Store
+agent_session.log
+training_status.json
+training.lock
+nul
